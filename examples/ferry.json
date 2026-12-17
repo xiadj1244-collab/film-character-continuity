@@ -1,0 +1,10 @@
+{
+  "sources": {"A":["identity","hair"],"B":["body"],"C":["outfit"]},
+  "lock":"虚构渡轮技师，38岁，方下颌，深灰短卷发，本人右耳垂小痣",
+  "shots":[
+    {"view":"front","ratio":"3:4","change":"头肩照，换上 C 的橙色防水外套"},
+    {"view":"left45","ratio":"9:16","change":"全身平视，橙色防水外套，头脚完整"},
+    {"view":"left","ratio":"9:16","change":"全身平视，橙色防水外套，右耳不可见"},
+    {"view":"back","ratio":"9:16","change":"全身平视，橙色防水外套，展示背部反光条"}
+  ]
+}
